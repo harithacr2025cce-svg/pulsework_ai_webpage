@@ -29,5 +29,8 @@
   },
   "optionalDependencies": {
     "@rolldown/binding-win32-x64-msvc": "^1.2.19"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
   }
 }
