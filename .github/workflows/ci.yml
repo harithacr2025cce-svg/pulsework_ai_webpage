@@ -1,3 +1,4 @@
+
 name: React Express CI
 
 on:
@@ -26,7 +27,7 @@ jobs:
         run: npm ci
 
       - name: Build frontend
-       working-directory: ./react.js/sample-project
+        working-directory: ./react.js/sample-project
         run: npm run build
 
       - name: Install backend dependencies
@@ -44,7 +45,7 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Run Snyk security check on server and my-project
+      - name: Run Snyk security scan
         uses: snyk/actions/node@master
         env:
           SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
